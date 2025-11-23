@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vineet Kumar - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="profile.jpg" alt="Vineet Kumar" class="profile-img">
+        <h1>Hello, I'm <span class="typing"></span></h1>
+        <p>Web Developer | Programmer | Designer</p>
+        <a href="resume.pdf" download class="btn">Download Resume</a>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <ul>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am Vineet Kumar, a passionate web developer and programmer.
+           I love to build creative and impactful projects!</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+            <div class="project-card">
+                <h3>Tic-Tac-Toe Game</h3>
+                <p>A simple and fun Tic-Tac-Toe game built using web technologies.</p>
+                <a href="https://github.com/vineet574/tic-tac-toe" target="_blank" class="project-btn">
+                    View on GitHub
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>Unit Converter (Java)</h3>
+                <p>A Java-based unit conversion tool for various measurement units.</p>
+                <a href="https://github.com/vineet574/UnitConverter-A-Java-Unit-Conversion-Tool" target="_blank" class="project-btn">
+                    View on GitHub
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>FaceMood – Emotion Music Player</h3>
+                <p>A real-time emotion-based music player that changes music by mood.</p>
+                <a href="https://github.com/vineet574/FaceMood-Real-Time-Emotion-Based-Music-Player" target="_blank" class="project-btn">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contact-form" class="contact-form">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn-form">Send Message</button>
+        </form>
+
+        <div class="social">
+            <a href="https://github.com/vineet574" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/vk0812/" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Vineet Kumar | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
